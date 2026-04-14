@@ -1,0 +1,51 @@
+/*Wilkes Was Here :)*/
+body {
+    background-color: #787CB5;
+}
+
+.test {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.centerText {
+    background: #fff;
+        max-width: 420px;
+        width: 100%;
+    text-align: center;
+    align-items: center;
+        border-radius: 10px;
+        padding: 30px;
+        margin: 10px auto;
+        margin-bottom: 30px;
+        box-sizing: border-box;
+    }
+    
+    .centerText input[type="text"],
+    .centerText input[type="submit"] {
+        background-color: #a5aae9;
+        border: none;
+        border-radius: 8px;
+        width: 100%;
+        max-width: 420px;
+        padding: 10px;
+        /* Consistent padding for all inputs */
+        margin: 5px 0;
+        /* Space between inputs */
+        box-sizing: border-box;
+        /* Ensures padding doesn't affect width */
+    }
+    
+    input[type="text"]::placeholder {
+        text-align: center;
+        color: #555;
+        /* Optional: Placeholder color for better contrast */
+    }
+    
+    input[type="submit"] {
+        cursor: pointer;
+        font-weight: bold;
+        /* Optional: Emphasize buttons */
+}
